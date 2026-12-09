@@ -1,0 +1,8 @@
+dist/
+*.ini
+*.log
+*.tmp
+.vs/
+*.user
+.vscode/
+.idea/
